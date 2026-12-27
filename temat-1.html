@@ -80,9 +80,32 @@
         </div>
       </section>
 
-      <section>
-        <h2>Czy AI może zanonimizować tekst za mnie?</h2>
-        <p>Czatbot w internecie nie, bo żeby usunąć dane, musiałby je najpierw dostać. Pomóc może „Znajdź i zamień” w edytorze tekstu albo program działający w całości na Twoim komputerze. Po każdym z nich i tak przeczytaj tekst samodzielnie.</p>
+      <section id="narzedzia">
+        <h2>Narzędzia, które działają na Twoim komputerze</h2>
+        <p>Czatbot w internecie nie zanonimizuje tekstu za Ciebie, bo żeby usunąć dane, musiałby je najpierw dostać. Te cztery sposoby działają lokalnie. Zacznij od pierwszego, a pracuj zawsze na kopii dokumentu.</p>
+        <ol class="plain">
+          <li><strong>„Znajdź i zamień” (Ctrl+H) w Wordzie lub LibreOffice.</strong> Wystarcza do krótkich tekstów. Zamień nazwisko na [UCZEŃ], a potem poszukaj odmienionych form: „Zieliński” nie znajdzie „Zielińskiego”. Szukaj więc początku słowa, np. „Zielińs”, i sprawdź też zdrobnienia.</li>
+          <li><strong>Automatyczne redagowanie w LibreOffice</strong> (bezpłatny). Przydaje się przy dłuższych dokumentach. Wybierz Narzędzia → Redaguj automatycznie, podaj listę słów do ukrycia i wyeksportuj zredagowany PDF. Ukryty tekst jest z niego usuwany, a nie tylko zasłaniany. Listę słów można zapisać i użyć ponownie, ale taki plik sam zawiera dane, więc trzymaj go w szkole.</li>
+          <li><strong>Inspektor dokumentów w Wordzie.</strong> Usuwa to, czego nie widać: komentarze, śledzone zmiany, nazwisko autora. Wybierz Plik → Informacje → Wyszukaj problemy → Przeprowadź inspekcję dokumentu. Nazwisk w samej treści nie ruszy.</li>
+          <li><strong>Model AI na własnym komputerze,</strong> np. w bezpłatnym programie LM Studio. Internet jest potrzebny tylko do pobrania programu i modelu, potem rozmowa nie opuszcza komputera. Potrzeba do tego około 16 GB pamięci RAM i zwykle pomocy szkolnego informatyka. Model może przeoczyć nazwisko albo zmienić sens zdania, więc porównaj wynik z oryginałem.</li>
+        </ol>
+        <details class="box">
+          <summary>Jak znaleźć wszystkie numery PESEL i telefony</summary>
+          <p>W LibreOffice dodaj cel typu „Wyrażenie regularne” i wpisz:</p>
+          <ul class="plain">
+            <li>PESEL: <code>\b[0-9]{11}\b</code></li>
+            <li>telefon: <code>\b[0-9]{3}[ -]?[0-9]{3}[ -]?[0-9]{3}\b</code></li>
+          </ul>
+          <p>Wzór znajdzie tylko typowy zapis. Numer z literówką albo kropkami trzeba wyłapać samodzielnie.</p>
+        </details>
+        <details class="box">
+          <summary>Polecenie dla modelu na własnym komputerze</summary>
+          <p>„W tekście poniżej zamień imiona i nazwiska na [OSOBA], nazwy szkół i miejscowości na [MIEJSCE], daty na [DATA], a numery i adresy na [DANE]. Niczego innego nie zmieniaj. Na końcu wypisz fragmenty, po których ktoś z okolicy mógłby rozpoznać tę osobę”.</p>
+        </details>
+        <div class="box key">
+          <p><strong>Uważaj na dwie pułapki.</strong> Czarny prostokąt narysowany na tekście w Wordzie lub PDF tylko go zasłania, a tekst pod spodem da się skopiować. Wtyczki, które obiecują anonimizację przy wklejaniu do czatbota, mogą pomijać nazwiska albo wkleić oryginał, gdy coś w nich nie zadziała.</p>
+        </div>
+        <p>Żadne z tych narzędzi nie wie, że „zwycięzca konkursu robotycznego” to w Waszym mieście jedna osoba. Dlatego krok 4, czyli czytanie oczami sąsiada, zawsze należy do Ciebie.</p>
       </section>
 
       <section>
@@ -95,6 +118,9 @@
         <ul class="plain">
           <li><a href="https://zpe.gov.pl/a/iv-do-czego-ai-nie-sluzy---szkolne-przyklady-dzialan-niepozadanych-41-przyklady-niewlasciwego-wykorzystywania-narzedzi-ai-przez-uczniow-nauczycieli-i-dyrektorow-szkol/DLLzz186W">Do czego AI nie służy: szkolne przykłady</a> (Zintegrowana Platforma Edukacyjna)</li>
           <li><a href="https://ki.pan.pl/app/uploads/2025/06/Biala-ksiega-AI-w-szkole_final_29.05.2025.pdf">Biała księga AI w szkole, PDF</a> (Komitet Informatyki PAN, 2025)</li>
+          <li><a href="https://help.libreoffice.org/latest/pl/text/shared/guide/auto_redact.html">Redagowanie automatyczne</a> (pomoc LibreOffice)</li>
+          <li><a href="https://support.microsoft.com/pl-pl/office/356b7b5d-77af-44fe-a07f-9aa4d085966f">Usuwanie ukrytych danych z dokumentów</a> (pomoc Microsoft)</li>
+          <li><a href="https://lmstudio.ai/docs/app/offline">Praca bez internetu w LM Studio</a> (dokumentacja, po angielsku)</li>
         </ul>
         <p class="small">Ten materiał ma charakter edukacyjny i nie zastępuje porady prawnej. W razie wątpliwości zapytaj inspektora ochrony danych w swojej szkole.</p>
         <p><a href="index.html">Wszystkie tematy</a></p>
