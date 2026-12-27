@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Co usunąć, zanim wkleisz tekst do czatbota – AI dla oświaty</title>
+  <meta name="description" content="Anonimizacja danych uczniów przed użyciem AI: przykład, cztery kroki i różnica między anonimizacją a pseudonimizacją.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Co usunąć, zanim wkleisz tekst do czatbota – AI dla oświaty">
+  <meta property="og:description" content="Anonimizacja danych uczniów przed użyciem AI: przykład, cztery kroki i różnica między anonimizacją a pseudonimizacją.">
+  <meta property="og:url" content="https://belferit.github.io/ai-dla-oswiaty/temat-1.html">
+  <meta property="og:locale" content="pl_PL">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2314234b'/><text x='16' y='23' font-family='Arial,sans-serif' font-size='19' font-weight='900' text-anchor='middle' fill='%23ffc94a'>B</text></svg>">
+  <meta name="theme-color" content="#14234b">
+  <link rel="stylesheet" href="wspolne/styl.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="brand"><a href="https://belferit.github.io/">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ffc94a"/><text x="16" y="23" font-family="Nunito, Arial, sans-serif" font-size="19" font-weight="900" text-anchor="middle" fill="#14234b">B</text></svg>
+        <span>BelferIT</span>
+      </a></p>
+      <p class="crumb"><a href="index.html">AI dla oświaty</a> · temat 1</p>
+      <h1>Co usunąć, zanim wkleisz tekst do czatbota</h1>
+      <p class="intro">Anonimizacja w szkole na jednym przykładzie i w czterech krokach.</p>
+      <p class="updated">Wersja robocza, 26 grudnia 2026</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main class="article">
+      <section>
+        <h2>Usunięcie nazwiska to dopiero początek</h2>
+        <p>Wklejając tekst do czatbota, wysyłasz go na serwer innej firmy. W zależności od usługi i ustawień może tam zostać zapisany, a czasem także posłużyć do ulepszania modelu. Dlatego o tym, co wysyłasz, trzeba zdecydować przed naciśnięciem Enter.</p>
+        <p>Człowieka można rozpoznać także bez nazwiska: po połączeniu klasy, szkoły i jednego nietypowego faktu. W małej miejscowości wystarczy czasem sam ten fakt.</p>
+      </section>
+
+      <section>
+        <h2>Sprawdź na przykładzie</h2>
+        <p>Nauczyciel chce wkleić do czatbota taki tekst. Kliknij każdy zaznaczony fragment i zobacz, czy może zostać. Uczeń i szkoła są zmyśleni.</p>
+        <div class="box" id="cwiczenie">
+          <p>Pomóż mi napisać opinię o uczniu. <span role="button" tabindex="0" class="frag" data-kind="out" data-why="Imię i nazwisko wskazują konkretną osobę. To jedyna rzecz, o której pamiętają prawie wszyscy.">Kacper Zieliński</span>, ur. <span role="button" tabindex="0" class="frag" data-kind="out" data-why="Data urodzenia razem z klasą zwykle wystarcza, żeby znaleźć jedną osobę. Jeśli wiek ma znaczenie, napisz „uczeń szkoły średniej”.">14 marca 2009 r.</span>, uczy się w klasie <span role="button" tabindex="0" class="frag" data-kind="out" data-why="Oznaczenie klasy zawęża grupę do około 30 osób. Zostaw sam etap nauki.">2 TI b</span> w <span role="button" tabindex="0" class="frag" data-kind="out" data-why="Nazwa szkoły zawęża poszukiwania z całej Polski do jednego budynku. Czatbotowi do niczego się nie przyda.">Technikum nr 4 w Lipowej Górze</span>. Ma <span role="button" tabindex="0" class="frag" data-kind="out" data-why="To informacja o zdrowiu, czyli dane szczególnie chronione (art. 9 RODO). Zamiast diagnozy opisz, jakiego wsparcia potrzebuje uczeń.">orzeczenie z powodu zespołu Aspergera</span> i <span role="button" tabindex="0" class="frag" data-kind="out" data-why="Tu nie ma żadnego nazwiska, a wystarczy jedno zapytanie w wyszukiwarce. Rzadki fakt działa jak podpis.">wygrał w tym roku wojewódzki konkurs robotyczny</span>. Na lekcjach <span role="button" tabindex="0" class="frag" data-kind="stay" data-why="To zostaje. Taki kłopot ma wielu uczniów, a bez tej informacji czatbot nie pomoże.">myli pętle z instrukcjami warunkowymi</span> i <span role="button" tabindex="0" class="frag" data-kind="stay" data-why="To zostaje. Opisuje potrzebę, nie osobę ani diagnozę.">lepiej pracuje, gdy polecenia są krótkie</span>. Kontakt z mamą: <span role="button" tabindex="0" class="frag" data-kind="out" data-why="Numer telefonu to dane osobowe rodzica. W poleceniu jest zupełnie zbędny.">600 000 000</span>.</p>
+          <p class="explain" id="wyjasnienie" aria-live="polite">Zacznij od dowolnego fragmentu.</p>
+        </div>
+        <details class="box">
+          <summary>Pokaż bezpieczną wersję polecenia</summary>
+          <p>„Napisz szkic opinii o uczniu szkoły średniej z przedmiotu programowanie. Uczeń myli pętle z instrukcjami warunkowymi i lepiej pracuje, gdy polecenia są krótkie. W miejscu imienia wstaw [UCZEŃ], w miejscu osiągnięć wstaw [OSIĄGNIĘCIA]. Uzupełnię je później”.</p>
+          <p>Prawdziwe dane dopisujesz już w dokumencie na szkolnym komputerze.</p>
+        </details>
+      </section>
+
+      <section>
+        <h2>Anonimizacja a pseudonimizacja</h2>
+        <div class="box scroll">
+          <table>
+            <thead><tr><th></th><th>Anonimizacja</th><th>Pseudonimizacja</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Na czym polega</th><td>Nikt nie może już ustalić, o kogo chodzi.</td><td>Nazwisko zastępuje kod, ale ktoś ma klucz.</td></tr>
+              <tr><th scope="row">Przykład</th><td>„Część uczniów myli pętle z warunkami”.</td><td>„Uczeń 07 myli pętle z warunkami”, a lista numerów leży w szufladzie.</td></tr>
+              <tr><th scope="row">Czy działa RODO</th><td>Nie, to już nie są dane osobowe.</td><td>Co do zasady tak, to nadal dane osobowe.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">Podstawa: art. 4 pkt 5 i motyw 26 RODO.</p>
+        <p>Zamiana „Kacper” na „Uczeń A” zmniejsza ryzyko, ale go nie usuwa. Najbezpieczniej pytać o problem, a nie o konkretne dziecko.</p>
+      </section>
+
+      <section>
+        <h2>Cztery kroki przed wklejeniem</h2>
+        <ol class="plain">
+          <li><strong>Zapytaj, czy ta osoba jest w ogóle potrzebna.</strong> Zwykle wystarczy opis sytuacji.</li>
+          <li><strong>Usuń to, co wskazuje wprost:</strong> nazwiska, PESEL, daty urodzenia, adresy, telefony, e-maile, numery z dziennika.</li>
+          <li><strong>Uogólnij to, co wskazuje pośrednio:</strong> klasę, szkołę, miejscowość, funkcję, nietypowe wydarzenia i osiągnięcia.</li>
+          <li><strong>Przeczytaj całość oczami sąsiada.</strong> Jeśli ktoś z okolicy domyśliłby się, o kogo chodzi, wróć do kroku 3.</li>
+        </ol>
+        <div class="box key">
+          <p><strong>Tego nie wklejaj nawet po skreśleniu nazwiska:</strong> orzeczeń i opinii z poradni, notatek pedagoga i psychologa, informacji o zdrowiu i sytuacji rodzinnej.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Czy AI może zanonimizować tekst za mnie?</h2>
+        <p>Czatbot w internecie nie, bo żeby usunąć dane, musiałby je najpierw dostać. Pomóc może „Znajdź i zamień” w edytorze tekstu albo program działający w całości na Twoim komputerze. Po każdym z nich i tak przeczytaj tekst samodzielnie.</p>
+      </section>
+
+      <section>
+        <h2>Jeśli dane już poszły</h2>
+        <p>Usuń rozmowę, zapisz, co i kiedy zostało wysłane, i od razu powiadom dyrektora oraz inspektora ochrony danych. To oni ocenią, czy trzeba zgłosić naruszenie. Mają na to mało czasu: co do zasady 72 godziny od stwierdzenia naruszenia (art. 33 RODO).</p>
+      </section>
+
+      <section>
+        <h2>Więcej na ten temat</h2>
+        <ul class="plain">
+          <li><a href="https://zpe.gov.pl/a/iv-do-czego-ai-nie-sluzy---szkolne-przyklady-dzialan-niepozadanych-41-przyklady-niewlasciwego-wykorzystywania-narzedzi-ai-przez-uczniow-nauczycieli-i-dyrektorow-szkol/DLLzz186W">Do czego AI nie służy: szkolne przykłady</a> (Zintegrowana Platforma Edukacyjna)</li>
+          <li><a href="https://ki.pan.pl/app/uploads/2025/06/Biala-ksiega-AI-w-szkole_final_29.05.2025.pdf">Biała księga AI w szkole, PDF</a> (Komitet Informatyki PAN, 2025)</li>
+        </ul>
+        <p class="small">Ten materiał ma charakter edukacyjny i nie zastępuje porady prawnej. W razie wątpliwości zapytaj inspektora ochrony danych w swojej szkole.</p>
+        <p><a href="index.html">Wszystkie tematy</a></p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>AI dla oświaty</strong> · bez ciasteczek i śledzenia</p>
+      <p><a href="https://belferit.github.io/">Strona główna BelferIT</a></p>
+    </div>
+  </footer>
+  <script>
+    const frags = [...document.querySelectorAll(".frag")];
+    const box = document.getElementById("wyjasnienie");
+    const show = f => {
+      const out = f.dataset.kind === "out";
+      f.classList.add(f.dataset.kind);
+      const left = frags.filter(x => !x.classList.contains("out") && !x.classList.contains("stay")).length;
+      const s = document.createElement("strong");
+      s.textContent = out ? "Usuń lub uogólnij. " : "Może zostać. ";
+      box.replaceChildren(s, f.dataset.why + (left ? " Do sprawdzenia: " + left + "." : " To już wszystkie fragmenty."));
+    };
+    frags.forEach(f => {
+      f.addEventListener("click", () => show(f));
+      f.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(f); }
+      });
+    });
+  </script>
+</body>
+</html>
